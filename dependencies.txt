@@ -1,0 +1,4 @@
+Discord.py
+ollama.py
+
+along with Ollama installed in your computer.
